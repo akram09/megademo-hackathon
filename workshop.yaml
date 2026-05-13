@@ -1,0 +1,11 @@
+name: opensearch-environment
+base: ubuntu@24.04
+sdks:
+  - name: claude-code
+  - name: vscode-remote
+actions:
+  claude-auto: |
+    claude --model $CLAUDE_MODEL --dangerously-skip-permissions --print "$@"
+
+  claude: |
+    claude --model $CLAUDE_MODEL --dangerously-skip-permissions "$@"
