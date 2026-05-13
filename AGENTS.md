@@ -128,6 +128,8 @@ kubectl exec <pod> -c <container> -- stat -c '%a %n' <tls-key-path>
 
 ### 8. Report Generation
 
+Always output the generated report to a file called `security-report-<charm-name>.md` in the working directory.
+
 Use this template:
 
 ```
